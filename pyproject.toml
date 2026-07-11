@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ira"
+version = "0.2.0"
+description = "Knowledge-graph RAG for retail: Neo4j + hybrid retrieval (NL→Cypher + vector RRF) + FastAPI + Cytoscape.js dashboard."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "pydantic>=2.5",
+  "neo4j>=5.14",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "numpy>=1.24",
+  "sentence-transformers>=2.5",
+  "litellm>=1.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+include = ["ira*"]

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ira · KG-RAG for retail</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+<script src="https://unpkg.com/cytoscape-cose-bilkent@4.1.0/cytoscape-cose-bilkent.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>Ira</h1>
+    <span class="sub">KG-RAG · Neo4j · hybrid retrieval</span>
+  </div>
+  <div class="kpis" id="kpis"><span class="pill">loading…</span></div>
+</header>
+
+<main>
+  <aside id="left">
+    <h2>Ask</h2>
+    <textarea id="q" rows="3" placeholder="e.g. What are the top selling products in France?"></textarea>
+    <div class="row">
+      <label>top-k <input id="k" type="number" value="8" min="1" max="20"></label>
+      <button id="ask">Ask</button>
+    </div>
+
+    <h2>Generated Cypher</h2>
+    <pre id="cypher">—</pre>
+
+    <h2>Fused ranking (RRF)</h2>
+    <ol id="fused"></ol>
+
+    <h2>Cypher rows</h2>
+    <div id="rows" class="tbl"></div>
+
+    <h2>Vector hits</h2>
+    <div id="vectorhits" class="tbl"></div>
+
+    <div class="stats">
+      <span id="latency">—</span>
+    </div>
+  </aside>
+
+  <section id="right">
+    <div id="cy"></div>
+    <div class="legend">
+      <span class="chip stock">Stock</span>
+      <span class="chip customer">Customer</span>
+      <span class="chip country">Country</span>
+      <span class="chip tx">Transaction</span>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

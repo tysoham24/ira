@@ -1,0 +1,22 @@
+# secrets — never commit
+.env
+.env.*
+*.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# data (kept small in the repo, but avoid model caches)
+.cache/
+~/.cache/torch/
+~/.cache/huggingface/
+
+.DS_Store
+.pytest_cache/

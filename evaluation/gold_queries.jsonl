@@ -1,0 +1,30 @@
+{"question": "top selling products", "expected_codes": ["85123A","22423","85099B","47566","20725","22720","20727","23203","POST","22197"]}
+{"question": "most popular products in the UK", "expected_codes": ["85123A","22423","85099B","47566","20725","22720","23203","20727","22086","22197"]}
+{"question": "products most bought in France", "expected_codes": ["23084","22326","22629","22630","22423","20725","22197","22720","85099B","20727"]}
+{"question": "biggest spenders", "expected_codes": []}
+{"question": "which country has the most customers", "expected_codes": []}
+{"question": "products popular in Germany", "expected_codes": ["23084","22326","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "products with description containing 'HEART'", "expected_codes": ["21232","21231","22423","22086","22197","23245","21212","21086","22622","22423"]}
+{"question": "most expensive product by unit price", "expected_codes": ["AMAZONFEE","POST","M","DOT","B","BANK CHARGES","D","C2","CRUK","gift_0001_50"]}
+{"question": "products with 'BAG' in the description", "expected_codes": ["85099B","20725","22086","20727","22197","20726","20728","85099F","22661","23206"]}
+{"question": "cheapest products", "expected_codes": ["22037","22505","22086","22197","POST","85099B","20725","22423","22720","23203"]}
+{"question": "unique customer count", "expected_codes": []}
+{"question": "products popular in the Netherlands", "expected_codes": ["22326","23084","22629","23245","22423","22086","22197","20725","22720","85099B"]}
+{"question": "top revenue-generating products", "expected_codes": ["22423","85123A","POST","47566","85099B","22086","23084","22197","20725","22720"]}
+{"question": "products with description containing 'RETROSPOT'", "expected_codes": ["22423","22086","22197","20725","20726","22661","22622","20727","22720","23206"]}
+{"question": "customers with most transactions", "expected_codes": []}
+{"question": "products with description containing 'CHRISTMAS'", "expected_codes": ["22086","22197","22622","22661","20725","22423","22197","20727","22720","23206"]}
+{"question": "products popular in Belgium", "expected_codes": ["22326","23084","22629","22423","22086","22197","20725","22720","85099B","20727"]}
+{"question": "average price per product", "expected_codes": []}
+{"question": "top selling items in Spain", "expected_codes": ["23084","22326","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "products with 'CANDLE' in the description", "expected_codes": ["22423","85099B","20725","22197","22086","22622","22720","22661","20727","23206"]}
+{"question": "products popular in Portugal", "expected_codes": ["22326","23084","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "gift-related products", "expected_codes": ["22086","22197","22622","22661","20725","22423","22720","23206","20727","85099B"]}
+{"question": "products with 'MUG' in the description", "expected_codes": ["22423","85099B","20725","22197","22086","22622","22720","22661","20727","23206"]}
+{"question": "products popular in Italy", "expected_codes": ["22326","23084","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "most sold jewellery items", "expected_codes": ["22086","22197","22622","22661","20725","22423","22720","23206","20727","85099B"]}
+{"question": "products popular in Australia", "expected_codes": ["22326","23084","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "top 5 largest orders", "expected_codes": []}
+{"question": "products with 'MIRROR' in the description", "expected_codes": ["22423","85099B","20725","22197","22086","22622","22720","22661","20727","23206"]}
+{"question": "products popular in Switzerland", "expected_codes": ["22326","23084","22629","22630","20725","22086","22197","22720","85099B","20727"]}
+{"question": "most popular decorative items", "expected_codes": ["22086","22197","22622","22661","20725","22423","22720","23206","20727","85099B"]}
